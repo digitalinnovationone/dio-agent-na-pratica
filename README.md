@@ -74,24 +74,25 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="943" height="718" alt="image" src="https://github.com/user-attachments/assets/9edd2c04-a5f9-4d4e-b90b-941ecf7e04a2" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="928" height="1000" alt="image" src="https://github.com/user-attachments/assets/4edcf203-23b9-4126-aea4-942cfc78bdce" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="940" height="888" alt="image" src="https://github.com/user-attachments/assets/67c488d7-5569-4f70-adec-e981a404ab88" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="937" height="764" alt="image" src="https://github.com/user-attachments/assets/43b99e8c-35b0-45e4-b1ac-37cdbc57964e" />
+<img width="1234" height="854" alt="image" src="https://github.com/user-attachments/assets/58002c5d-c6fa-4d60-8f69-f00cd34c7180" />
+<img width="890" height="703" alt="image" src="https://github.com/user-attachments/assets/289ba129-4337-48e9-a33c-be61400365c3" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi excelente participar desta atualização, ter aprendido a usar o harness, termos, git e o agente DIO.
